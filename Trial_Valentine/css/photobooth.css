@@ -1,0 +1,108 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(#fde4ec, #f8bbd0);
+  min-height: 100vh;
+}
+
+.booth {
+  max-width: 420px;
+  margin: auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #5a0f2e;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* CAMERA */
+.camera-wrapper {
+  position: relative;
+}
+
+video {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* COUNTDOWN */
+.countdown {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  color: white;
+  background: rgba(0,0,0,0.25);
+  opacity: 0;
+}
+
+/* SHUTTER ANIMATION */
+.shutter {
+  position: absolute;
+  inset: 0;
+  background: black;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* RING FLASH (FRONT CAM) */
+.ring-flash {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  box-shadow: 0 0 0 2000px white;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* FLIP BUTTON */
+.flip-btn {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 1.2rem;
+}
+
+/* RESULT */
+.result {
+  margin-top: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* POLAROID */
+canvas {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+}
+
+#saveBtn {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 26px;
+  border-radius: 30px;
+  background: #ff6f91;
+  color: white;
+  text-decoration: none;
+}

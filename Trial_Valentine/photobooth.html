@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Booth</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/photobooth.css">
+</head>
+
+<body>
+
+<div class="booth">
+
+  <h1>Photo Booth 📸</h1>
+  <p class="subtitle">Our Personal Remote Photo Booth 📸🫂</p>
+  <p class="subtitle">Capturing Moments while Creating Memories 🥰❤️</p>
+
+  <!-- CAMERA -->
+  <div class="camera-wrapper" id="cameraWrapper">
+    <video id="video" autoplay playsinline></video>
+
+    <div class="ring-flash" id="ringFlash"></div>
+    <div class="shutter"></div>
+    <div class="countdown" id="countdown"></div>
+
+    <button class="flip-btn" id="flipBtn">🔄</button>
+  </div>
+
+  <!-- RESULT -->
+  <div class="result hidden" id="result">
+    <canvas id="stripCanvas"></canvas>
+    <a id="saveBtn" download="photobooth-memory.png">Save to gallery ✨</a>
+  </div>
+
+</div>
+
+<script src="js/photobooth.js"></script>
+</body>
+</html>

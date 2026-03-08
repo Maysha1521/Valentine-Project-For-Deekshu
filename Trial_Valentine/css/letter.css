@@ -1,0 +1,138 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(#f1dcc3, #d2b48c);
+  font-family: "Playfair Display", serif;
+}
+
+
+/* Stage */
+.stage {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Wrapper */
+#envelope-wrap {
+  width: 80%;
+  max-width: 420px;
+  position: relative;
+  text-align: center;
+}
+
+/* Envelope */
+#envelope {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  filter: drop-shadow(0 25px 35px rgba(0,0,0,.35));
+  cursor: pointer;
+}
+
+/* Body */
+.body {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#f7ecd6, #e8d3ac);
+  border-radius: 8px;
+  z-index: 1;
+}
+
+/* Flap */
+.flap {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 120px;
+  background: linear-gradient(#f0e1c5, #dbc49a);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top;
+  transition: transform 1.2s ease;
+  z-index: 3;
+}
+
+/* Wax */
+.wax {
+  position: absolute;
+  width: 52px;
+  height: 52px;
+  background: radial-gradient(circle, #8b1e1e, #4b0f0f);
+  border-radius: 50%;
+  top: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+}
+
+/* Handwritten text */
+.to-name {
+  position: absolute;
+  bottom: 30px;
+  left: 24px;
+  font-family: "Homemade Apple", cursive;
+  font-size: 1.1rem;
+  opacity: .75;
+  z-index: 2;
+}
+
+/* Letter */
+#letter {
+  position: absolute;
+  width: 100%;
+  top: 40px;
+  transform: translateY(40px);
+  opacity: 0;
+  transition: transform 1.5s ease, opacity 1.5s ease;
+  z-index: 5;
+  pointer-events: none;
+}
+
+/* Letter paper */
+.letter-paper {
+  background: linear-gradient(#fff7e6, #f0dfb8);
+  padding: 40px 30px;
+  line-height: 1.9;
+  color: #3b2a18;
+  box-shadow: 0 20px 40px rgba(0,0,0,.25);
+  border-radius: 6px;
+}
+
+/* Decorative text */
+.from-to, .memory-stamp {
+  text-align: center;
+  opacity: .6;
+}
+
+.memory-stamp {
+  font-size: .8rem;
+  margin-bottom: 30px;
+}
+
+.signature {
+  margin-top: 40px;
+  font-family: "Homemade Apple", cursive;
+  transform: rotate(-1deg);
+}
+
+/* Close button */
+#closeLetter {
+  margin-top: 30px;
+  background: transparent;
+  border: none;
+  font-size: .9rem;
+  opacity: .6;
+  cursor: pointer;
+}
+
+/* Open state */
+.open .flap {
+  transform: rotateX(180deg);
+}
+
+.open #letter {
+  transform: translateY(-220px);
+  opacity: 1;
+  pointer-events: auto;
+}

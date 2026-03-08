@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Love Vault</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/love-vault.css">
+</head>
+
+<body>
+
+<!-- PASSWORD OVERLAY -->
+<div id="lock-screen">
+
+  <h1>Enter The Password</h1>
+
+  <div class="digit-boxes">
+    <div class="digit">•</div>
+    <div class="digit">•</div>
+    <div class="digit">•</div>
+    <div class="digit">•</div>
+  </div>
+
+  <div class="keypad">
+    <button>1</button><button>2</button><button>3</button>
+    <button>4</button><button>5</button><button>6</button>
+    <button>7</button><button>8</button><button>9</button>
+    <button class="empty"></button>
+    <button>0</button>
+    <button id="clear">⌫</button>
+  </div>
+
+</div>
+
+<!-- VAULT CONTENT -->
+<div id="vault-content">
+
+  <!-- WHY I LOVE YOU -->
+  <section class="why-love">
+    <h2>Why I Love You 🫶🏻</h2>
+    <p class="hint">Click whenever you need to feel loved.</p>
+    <button id="love-btn">I Love Youu...</button>
+    <div id="love-message"></div>
+  </section>
+
+  <div class="section-divider">❤︎</div>
+
+  <!-- VALENTINE -->
+  <section class="valentine">
+    <h2>Deekshuu…</h2>
+    <p class="val-question">Will you be my Valentine? 💖</p>
+
+    <div class="val-buttons">
+      <button class="yes-btn">YES 💕</button>
+      <button class="yes-btn alt">Obviously YES 😌</button>
+    </div>
+
+    <div class="val-response"></div>
+  </section>
+
+  <div class="section-divider">💍</div>
+
+  <!-- RING SECTION -->
+  <section class="ring-section">
+
+  <p class="ring-intro">Here’s a Ring 🫶🏻</p>
+
+  <div class="ring-box" id="ringBox">
+    <div class="ring-lid"></div>
+
+    <div class="ring">
+      <div class="diamond"></div>
+      <div class="shine"></div>
+    </div>
+  </div>
+
+  <p class="ring-text" id="ringText">
+    Not a promise for today…<br>
+    but for <strong>FOREVER</strong> 🧿♾️
+  </p>
+
+</section>
+
+
+</div>
+
+<script src="js/love-vault.js"></script>
+</body>
+</html>

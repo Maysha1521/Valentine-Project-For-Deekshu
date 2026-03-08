@@ -1,0 +1,100 @@
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  color:white;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../assets/photos/memory-lane-bg.png");
+
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+}
+
+/* TITLE */
+.title{
+  text-align:center;
+  margin-top:30px;
+  font-size:40px;
+  color:#ffe4ec;
+  text-shadow:0 4px 15px rgba(0,0,0,0.8);
+}
+
+/* SUBTEXT */
+.flip-hint{
+  text-align:center;
+  margin-bottom:30px;
+  color:#ffd1dc;
+}
+
+/* WALL */
+.wall{
+  position:relative;
+  height:1200px;
+  max-width:500px;
+  margin:auto;
+}
+
+/* POLAROID */
+.polaroid{
+  position:absolute;
+  width:190px;
+  height:250px;
+  perspective:1000px;
+}
+
+/* INNER */
+.inner{
+  width:100%;
+  height:100%;
+  position:relative;
+  transition:transform 0.8s ease;
+  transform-style:preserve-3d;
+}
+
+.inner.flipped{
+  transform:rotateY(180deg);
+}
+
+/* FRONT + BACK */
+.front,
+.back{
+  position:absolute;
+  width:100%;
+  height:100%;
+  border-radius:10px;
+  backface-visibility:hidden;
+  overflow:hidden;
+}
+
+/* FRONT IMAGE */
+.front img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* BACK TEXT SIDE */
+.back{
+  background:white;
+  color:#333;
+  transform:rotateY(180deg);
+  padding:14px;
+  box-sizing:border-box;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-size:14px;
+}
+
+/* SCATTER POSITIONS */
+.polaroid:nth-child(1){ top:40px; left:30px; transform:rotate(-8deg); }
+.polaroid:nth-child(2){ top:200px; right:20px; transform:rotate(7deg); }
+.polaroid:nth-child(3){ top:380px; left:60px; transform:rotate(-6deg); }
+.polaroid:nth-child(4){ top:550px; right:40px; transform:rotate(5deg); }
+.polaroid:nth-child(5){ top:720px; left:40px; transform:rotate(-5deg); }
+.polaroid:nth-child(6){ top:880px; right:30px; transform:rotate(6deg); }
+.polaroid:nth-child(7){ top:1050px; left:90px; transform:rotate(-7deg); }
